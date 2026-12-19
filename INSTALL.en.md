@@ -6,9 +6,9 @@
 
 1. Use 64-bit Windows with Microsoft Edge WebView2 and .NET Framework 4.8. Select the latest Windows Stable release and download its Setup-x64.exe attachment.
 2. To verify a manual download, compare the SHA-256 reported by PowerShell Get-FileHash with the release notes. Save your work, then run setup directly.
-3. Setup detects the previous installation and asks Cockpit to exit. If a file is busy, close the application and retry. Existing layouts, themes, shortcuts and personal backgrounds are retained. Public installers omit video footage.
-4. Start offline to arrange the dashboard. Enable telemetry in the game before connecting. Enter the passphrase only on your own device.
-5. Check for updates from the launcher or dashboard. Stable is the default. Beta is opt-in. Each download source operates independently. The viewer verifies releases before opening setup.
+3. Setup detects the previous installation and asks Cockpit to exit. If a file is busy, close the application and retry. Existing layouts, themes, shortcuts and personal backgrounds are retained. Windows 1.4.1 and later include the launcher video and poster.
+4. Start offline to arrange the dashboard. Under Options → Comms, select Local Only and enable Game Telemetry. Enable actions only for controls and debug info only for performance data. Enter your own passphrase and connect to 127.0.0.1:2942. See Connection guide in the launcher.
+5. Open Updates & history from the launcher or dashboard. Choose daily, twice daily or manual checks. Stable is the default. Beta is opt-in. Each download source operates independently. The viewer verifies releases before opening setup.
 6. The uninstaller keeps your profile by default. Clear the checkbox and confirm to erase this account's profile.
 
 ## Android companion
