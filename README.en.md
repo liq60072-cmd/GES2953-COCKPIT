@@ -2,13 +2,13 @@
 
 [简体中文](README.md) · [Installation and updates](INSTALL.en.md)
 
-A Windows x64 Star Citizen telemetry dashboard with customizable instruments, separate control windows, tiered alerts and per-display layouts.
+A Windows x64 Star Citizen telemetry dashboard with customizable instruments, separate control windows, tiered alerts and per-display layouts. Pair an Android phone or tablet as a read-only companion display.
 
 ## Downloads
 
 [GitHub releases](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases) · [CNB releases](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases)
 
-Choose the latest Windows x64 **Stable** installer. Beta builds are clearly marked. Run setup once to enable online updates. Future updates are available from the launcher or dashboard.
+Choose the latest **Stable** Windows installer (Setup-x64.exe) for your PC or the Android APK for your phone or tablet. Beta builds are clearly marked. Check for Windows updates in the launcher or dashboard. Companion displays require Windows app version 1.4.0 or later.
 
 This repository distributes application binaries and signed update feeds. Keep passphrases, logs and private settings off public pages.
 

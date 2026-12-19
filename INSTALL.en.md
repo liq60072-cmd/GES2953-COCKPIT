@@ -11,6 +11,11 @@
 5. Check for updates from the launcher or dashboard. Stable is the default. Beta is opt-in. Each download source operates independently. The viewer verifies releases before opening setup.
 6. The uninstaller keeps your profile by default. Clear the checkbox and confirm to erase this account's profile.
 
-When an Android release is available, select its APK and confirm installation in the Android system prompt. Mobile and Windows versions are managed independently.
+## Android companion
+
+1. Update the Windows app to 1.4.0 or later. Install the Android.apk attachment on a phone or tablet running Android 8 or newer with System WebView 111 or newer.
+2. Use the same trusted LAN or connect a data cable and enable USB tethering on the phone. Tethering may use mobile data.
+3. Click the monitor and phone icon in the PC sidebar. Enable read-only LAN access and generate a pairing code. Tap Scan to pair on the phone within two minutes. Keep the code private. The phone does not need your game passphrase.
+4. Keep the Windows app running and connected to the game. The companion displays telemetry and cannot control your ship. Choose Current Location in Add Module and configure arrival titles and voice in companion settings.
 
 An independent, unofficial fan project by GES2953. Not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries. Free non-commercial use only. The installer includes licensing and third-party notices.
