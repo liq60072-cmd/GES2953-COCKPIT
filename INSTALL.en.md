@@ -6,14 +6,16 @@
 
 1. Use 64-bit Windows with Microsoft Edge WebView2 and .NET Framework 4.8. Select the latest Windows Stable release and download its Setup-x64.exe attachment.
 2. To verify a manual download, compare the SHA-256 reported by PowerShell Get-FileHash with the release notes. Save your work, then run setup directly.
-3. New installations use %LOCALAPPDATA%\GES2953 by default and create desktop and Start menu shortcuts. Upgrades retain the current folder, layouts, themes, shortcuts and personal backgrounds. If a file is busy, close the application and retry. The installer includes the launcher video and poster.
-4. Start offline to arrange the dashboard. Under Options → Comms, select Local Only and enable Game Telemetry. Enable actions only for controls and debug info only for performance data. Enter your own passphrase and connect to 127.0.0.1:2942. See Connection guide in the launcher.
+3. New installations use %LOCALAPPDATA%\GES2953 by default and create desktop and Start menu shortcuts. Upgrades retain the current folder, layouts, themes, shortcuts and personal backgrounds. If a file is busy, close the application and retry. The optional launcher video, poster and voice pack are supplied separately.
+4. Start offline to arrange the dashboard. Under Options → Comms, set Local Services Access to Local Only. Set Game Telemetry, Game Telemetry Actions and Game Telemetry Debug Info to Yes. Enter your own passphrase and connect to 127.0.0.1:2942. See User guide → Game link in the launcher.
 5. Open Online update for release notes and daily, twice daily or manual checks. Stable is the default. Checks only notify you. Select Update later while playing. From 1.7.1, Update now and restart prefers CNB with GitHub fallback, verifies the download, checks the installation, then updates in place and restarts. Connections, canvases and component settings are preserved. Windows may request permission in protected folders. Older clients may still show the setup wizard once.
 6. The uninstaller keeps your profile by default. Clear the checkbox and confirm to erase this account's profile.
 
 ## Canvases
 
 With Windows app 1.6.0 or later, open Canvases → Manage and select a screen. Add modules to a new canvas or drop one onto empty screen space to use it on its own. Drag layers across screens and resize using the handles. From 1.7, closing the separate editor leaves output running. Start output to show your layout. Stop output to restore each browser's local dashboard. Pair browsers before assigning mobile screens.
+
+On Windows 2.0.0 or later, find Firepower in Add Module. Select a weapon group or gun and use Target to pick a ship manually. The 30-second estimate starts fully loaded. Deflection estimates assume intact factory armor and no shields. Hits and actual damage are unknown.
 
 ## Mobile Display
 
@@ -24,4 +26,4 @@ With Windows app 1.6.0 or later, open Canvases → Manage and select a screen. A
 5. **Optional Ship Controls**. Enable Game Telemetry Actions under Options → Comms in the game. Under Mobile Display → Paired devices on the PC, authorize your device, then add Ship Controls on that display. Available actions depend on the game and seat. Revoke at any time from the PC. The HTTPS fallback is read-only.
 6. **Android app updates**. On 1.1.0 or earlier, install 1.1.1 or later over the existing app once. In Companion → Updates & history, select daily (default), twice daily or manual checks. While the app is open, updates can download automatically over unmetered connections. Tap Install after verification and approve the Android system prompts.
 
-An independent, unofficial fan project by GES2953. Not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries. Free non-commercial use only. The installer includes licensing and third-party notices.
+An independent, unofficial fan project by GES2953. Not affiliated with or endorsed by Cloud Imperium Games or Roberts Space Industries. Free non-commercial use only. The installer includes licensing and third-party notices. The viewer displays local game telemetry and can share it with paired screens. Settings remain on this PC until removed, optionally at uninstall. Live data requires the local game service. Simulation is for preview only. For support or privacy inquiries, request contact at https://github.com/liq60072-cmd/GES2953-COCKPIT/issues. Do not post personal data, device IDs, pairing codes, passphrases or logs.
