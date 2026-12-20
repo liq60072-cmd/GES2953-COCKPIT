@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Installation and updates](INSTALL.en.md)
 
-A Windows x64 Star Citizen dashboard. Start telemetry, canvases, arrival titles and the flight recorder independently. Drag canvases and standalone panels between monitors and paired browser displays. Use Android, iPhone, iPad or a modern browser as a Mobile Display. Paired devices start in read-only mode. Grant Ship Controls to individual devices on your PC.
+A Windows x64 Star Citizen dashboard. Start telemetry, canvases and arrival titles independently. Drag canvases and standalone panels between monitors and paired browser displays. Use Android, iPhone, iPad or a modern browser as a Mobile Display. Paired devices start in read-only mode. Grant Ship Controls to individual devices on your PC.
 
 ## Downloads
 
