@@ -2,13 +2,28 @@
 
 [English](README.en.md) · [安装与升级](INSTALL.md)
 
-星际公民 Windows x64 飞船监控面板。控制中心可独立启停实时遥测、画布与组件及大字播报。可从屏幕缩略图把画布和独立仪表拖到显示器或已配对的浏览器。Android、iPhone、iPad 与现代浏览器可作为独立移动副屏。默认只读，可在电脑上为指定设备开启飞船控制。
+《星际公民》Windows x64 座舱仪表盘。把飞船仪表放到第二块屏幕、手机或平板上，也可以离线试排布局。
 
-## 下载安装
+**稳定版 3.1.1**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v3.1.1/GES2953-COCKPIT-3.1.1-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1)
 
-[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases)　[国际下载 · GitHub](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases)
+已安装的用户可在启动器或仪表盘打开「在线更新」，保存编辑后选择「立即更新并重启」。
 
-只需下载 Windows x64 稳定版（Setup-x64.exe）。手机和平板请用系统相机扫码，在浏览器打开副屏，无需安装应用。电脑版可在启动器或仪表盘检查更新。
+## 3.1.1 更新要点
+
+- 从 3.1.0 升级前请保存编辑。若出现关闭提示，请选「退出」。若已收至托盘，请从托盘退出后重试。新版改善了更新时的退出流程，减少背景视频占用和短暂文件锁导致的失败。
+- 从 3.1.1 起，更新页可将验证通过的完整安装包保存到「下载」文件夹。下载后不会自动运行，方便稍后自行安装。
+- 修复 Stream Deck 按住按键时，切换配置或刷新按键可能重复触发操作的问题。已安装旧插件的用户请重新导入新版插件。
+- 换座或断流时停止旧航程播报，减少语音串播。切换岗位后清除旧目标，避免沿用其他岗位的电容估算。
+- 窗口接近正方形时减少横竖布局反复切换。改进撤回统计授权后的跨窗口同步和重启检查。
+
+**历次稳定版日志**　[3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
+
+## 快速上手
+
+- **多屏画布**　把仪表拖到目标屏幕，在编辑器按 F1 查看图文教程。
+- **离线预览**　无需启动游戏即可预览正常飞行、战斗受损、量子航行和紧急报警。预览不会发送指令。
+- **移动副屏**　用手机或平板扫码，在浏览器打开，无需安装应用。在电脑上确认只读或完整船控，之后可调整或撤销授权。
+- **语音与外设**　可选凌霄、长风或自定义语音，支持妙联宝 MiraBox 和 Elgato Stream Deck 配套插件。
 
 本仓库仅分发软件和签名更新清单。请勿在公开页面提交口令、日志或个人配置。
 

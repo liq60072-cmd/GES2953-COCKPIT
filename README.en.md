@@ -2,13 +2,28 @@
 
 [简体中文](README.md) · [Installation and updates](INSTALL.en.md)
 
-A Windows x64 Star Citizen dashboard. Start telemetry, canvases and arrival titles independently. Drag canvases and standalone panels between monitors and paired browser displays. Use Android, iPhone, iPad or a modern browser as a Mobile Display. Paired devices start in read-only mode. Grant Ship Controls to individual devices on your PC.
+A Windows x64 cockpit dashboard for Star Citizen. Move instruments to a second monitor, phone or tablet, or try out layouts offline.
 
-## Downloads
+**Stable 3.1.1** · [Download installer](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v3.1.1/GES2953-COCKPIT-3.1.1-Setup-x64.exe) · [CNB mirror](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [Release notes and checksum](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1)
 
-[GitHub releases](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases) · [CNB releases](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases)
+Already installed? Save your edits, check for updates in the launcher or dashboard, then choose the option to update and restart.
 
-Download only the **Stable** Windows installer (Setup-x64.exe). On a phone or tablet, scan the QR code with the system camera and open the display in a browser. No mobile app is required. Check for Windows updates in the launcher or dashboard.
+## What's new in 3.1.1
+
+- Save your work before updating from 3.1.0. Choose Exit if prompted. If Cockpit is in the tray, exit it there and retry. This release improves shutdown during updates and handles background video reads and brief file locks.
+- Starting with 3.1.1, save a verified full installer to Downloads from the update page. Run it yourself when ready.
+- Fixed repeated actions when a held Stream Deck key refreshes or profiles change. Reimport the bundled plugin if you use an older version.
+- Stale travel cues stop on seat changes or lost telemetry. Changing stations clears the previous target and keeps capacitor estimates separate.
+- Near-square windows keep a steadier canvas orientation. Analytics opt-outs now sync more reliably across windows and are rechecked on startup.
+
+**Stable release history** · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
+
+## Get started
+
+- **Multiple displays** — Drag instruments to a screen. Press F1 in the canvas editor for the illustrated guide.
+- **Offline preview** — Try normal flight, combat damage, quantum travel and emergency alerts without starting the game. Preview sends no commands.
+- **Mobile display** — Scan the QR code with a phone or tablet and open the browser. No app is required. Approve read-only access or full ship controls on the PC. You can change or revoke access later.
+- **Audio and devices** — Choose a built-in voice or your own recordings. Plugins are available for MiraBox and Elgato Stream Deck.
 
 This repository distributes application binaries and signed update feeds. Keep passphrases, logs and private settings off public pages.
 
