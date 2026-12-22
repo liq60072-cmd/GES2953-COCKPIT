@@ -4,26 +4,20 @@
 
 《星际公民》Windows x64 座舱仪表盘。把飞船仪表放到第二块屏幕、手机或平板上，也可以离线试排布局。
 
-**稳定版 5.0.0**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v5.0.0/GES2953-COCKPIT-5.0.0-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0)
+**稳定版 5.0.1**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v5.0.1/GES2953-COCKPIT-5.0.1-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1)
 
 已安装的用户可在启动器或仪表盘打开「在线更新」，保存编辑后选择「立即更新并重启」。
 
-## 5.0.0 更新要点
+## 5.0.1 更新要点
 
-- 在首页选择要运行的模块，例如「实时遥测」和「画布与组件」，点「启动所选」一起运行。每一行也能单独启停。自动恢复会记住上次连上游戏时的组合。没进游戏？点「离线预览」先看布局。
-- 在画布中添加艾希。她会随播报做口型和表情，也会回应键鼠动作和飞行过载。想让她留在桌面上，可单独悬浮，调整大小和透明度，再开启鼠标穿透。
-- 点首页「舰载伙伴」，为艾希选择卡通或经典声线。飞行、跃迁、战斗和生命体征变化都有对应播报。卡通声线还会介绍主要地点，偶尔在游戏内到账播报后接话。
-- 在画布中添加物理挂件，选择造型或导入自己的图片，再调节绳长和阻尼。打开模拟预览，观察挂件如何随飞船运动摆动。已投放到桌面的组件也会同步预览。
-- 在空白处拖框，或按住 Ctrl 点选增减组件，按住 Shift 可连续选择。选好后一起移动、对齐、等距排列或编组。「快速排列」可预览布局并保存模板。按 F1 查看图文教程。
-- 屏幕提示与声音可分开设置。在「语音中心」按分类开关播报、调整音量、指定设备并试听。找到「到账提醒」一行，可单独调整游戏内到账的金币声和金额播报。
-- 电脑和手机连到同一局域网。在「移动副屏」允许局域网连接，选择「仅语音」。手机扫码后点「接收电脑音频」，保持网页在前台。回电脑打开「语音中心 → 管理输出」，选手机并试听。可显示播放波形。仅语音不传画布，也不授予船控。
-- 二维码和配对码到期自动刷新。连不上时，在「移动副屏」选择手机所在的网络，检查本机 HTTPS 和防火墙，或导出脱敏诊断报告。自定义快捷键在「按键面板 → 编辑布局」设置，键位自动分配。保存布局不会授权，重连后需在电脑重新授权。
-- 在游戏「选项菜单」打开最右侧的「通讯、面部捕捉、VR & 头瞄」，滚到最底部。同机看仪表只需把「本地服务访问」设为「仅本地」，「游戏遥测」设为「是」。复制自己的访问口令，粘贴到座舱「游戏连接」。无需开启船控。
-- 仪表读数不变时复用已有画面，减少桌面和移动副屏的重复绘制。断流后减少重复请求，避免反复扫描外设。隐藏或关闭媒体后减少后台加载。
-- 修复地点介绍漏播、重置播报丢失声线、粘贴配对码缺位、浏览器反复重连、拖动快捷方式误打开和多选只移动一项。启动偏好保存失败会提示，更新失败后保留错误状态，重试仍会重新验签。
-- 升级前请保存编辑并从托盘退出座舱。首次升级到 5.0 会开启已支持的播报场景，之后保留你的修改。想减少播报，可在「座舱播报 → 高级自定义」调整场景和频率。手机回到前台或重连后，请再次点「接收电脑音频」。
+- 每次启动座舱时自动检查一次。没有新版就直接进入座舱，有新版可选「查看更新」或「暂不更新」。在「在线更新」中可随时点「立即检查」，选「自动更新」也要确认后才会安装并重启。只下载完整安装包的用户需自行运行。
+- 重新开启局域网连接时，如果端口还在释放，座舱会短暂重试。手机浏览器地址和复制按钮直接显示，连不上时再展开排查，查看证书和防火墙提示。
+- 新配对的设备会根据浏览器信息显示为 iPhone、iPad、安卓手机或安卓平板。无法判断时显示为浏览器副屏。已有设备的权限保持不变。
+- 在画布添加「物理挂件」即可选择七款内置飞船造型，无需导入机库。舰载伙伴隐藏了本地导入和媒体槽选项。
+- 在「语音中心」统一调整分类音量和输出设备。「高级自定义」已移除重复的分类输出、语音包编辑与导入、事件绑定和地点清单导出入口。
+- 外设管理中的「授权船控」按钮更醒目。只看仪表可以保持只读，需要控制时再单独授权。
 
-**历次稳定版日志**　[5.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
+**历次稳定版日志**　[5.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1) · [5.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
 
 ## 快速上手
 
