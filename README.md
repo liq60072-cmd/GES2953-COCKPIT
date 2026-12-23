@@ -4,21 +4,19 @@
 
 《星际公民》Windows x64 座舱仪表盘。把飞船仪表放到第二块屏幕、手机或平板上，也可以离线试排布局。
 
-**稳定版 5.0.4**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v5.0.4/GES2953-COCKPIT-5.0.4-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.4)
+**稳定版 5.0.5**　[国内下载 · CNB](https://cnb.cool/GESLEE9933/GES2953-COCKPIT/-/releases) · [GitHub 下载安装包](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/download/windows-stable-v5.0.5/GES2953-COCKPIT-5.0.5-Setup-x64.exe) · [本版日志与校验值](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.5)
 
 已安装的用户可在启动器或仪表盘打开「在线更新」，保存编辑后选择「立即更新并重启」。
 
-## 5.0.4 更新要点
+## 5.0.5 更新要点
 
-- 在画布编辑器中，拖进画布的组件会随画布移动。拖到屏幕空白处即可独立放置。拖动角点可以调整画布或组件的大小。
-- 艾希可根据你驾驶的飞船自动换装。85 套装扮覆盖飞船目录中的 206 个型号。你也可以指定一套装扮，或关闭装饰。
-- 载具信息、厂商组件和金属铭牌现可显示 17 家厂商的原版标志，其余显示文字。铭牌可跟随载具或手动选择，旧飞船挂件自动对应到所属厂商。
-- 在语音中心首页分别调整战斗、飞行与机动、量子航行、舰船系统和角色与任务的播报频率。普通战斗提示默认降至原频率的 80%，紧急警报保留。
-- 受击灯首次亮起时提醒一次。换地点、换船或从导航切回战斗模式后，下次亮灯会再次提醒。可在语音中心单独关闭受击提醒。
-- 手机或平板扫码配对后即可显示仪表。在副屏点「接收电脑音频」，再到电脑的语音中心选择该设备，无需另外配对。
-- 新版启动超时会恢复旧版。修复部分关闭 UAC 的电脑在同一账户更新时出现错误 19 的问题。若仍无法自动更新，请下载完整安装包，从系统托盘退出座舱后安装，无需更改 UAC。
+- 在画布添加星图，浏览斯坦顿、派罗和尼克斯。可跟随飞船、查看量子航程，也能拖动和缩放。区域示意仅供参考，断线时保留最后位置。
+- 新增69句地点语音，现有90个主题覆盖528个地点。同类站点共用介绍，短时间切换时减少重复播报。
+- 更新397条中文地点名称，保留旧语音文件名匹配。量子退出与抵达提示合并处理。
+- 在电脑端导入仪表 JSON 或 GESPACK 文件，也可以在创作台预览和调整仪表。仅授权运行可信来源的脚本。
+- 手机船控支持收藏和按压反馈。外设可单独校准按键，控制权限按设备确认。
 
-**历次稳定版日志**　[5.0.4](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.4) · [5.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1) · [5.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
+**历次稳定版日志**　[5.0.5](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.5) · [5.0.4](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.4) · [5.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.1) · [5.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v5.0.0) · [3.1.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.1) · [3.1.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.1.0) · [3.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v3.0.0) · [2.2.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.2.0) · [2.0.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.2) · [2.0.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.1) · [2.0.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v2.0.0) · [1.8.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.8.0) · [1.7.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.7.1) · [1.6.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.6.0) · [1.4.2](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.2) · [1.4.1](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.1) · [1.4.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.4.0) · [1.3.0](https://github.com/liq60072-cmd/GES2953-COCKPIT/releases/tag/windows-stable-v1.3.0)
 
 ## 快速上手
 
